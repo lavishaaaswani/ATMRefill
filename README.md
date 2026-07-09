@@ -248,13 +248,7 @@ Detected 1,095 true, contextual anomalies out of 109,500 total records.
 Successfully inserted 1,050 prediction records into MongoDB (atm_analytics.predictions)
 ```
 
----
 
-## Academic Context
-
-Developed as a **Big Data Analytics** capstone project (BITE411L) at **Vellore Institute of Technology**, demonstrating mastery of distributed processing, NoSQL storage, time-series forecasting, and anomaly detection in a unified financial operations pipeline.
-
----
 
 ## Future Enhancements
 
